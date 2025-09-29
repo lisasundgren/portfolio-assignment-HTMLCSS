@@ -1,0 +1,415 @@
+* {
+    margin: auto;
+}
+
+a {
+    text-decoration: underline;
+    color: #1a1a1a;
+}
+
+li {
+    display: inline;
+}
+
+body {
+    background-color: #e6e6e6;
+    color: #1a1a1a;
+    font-size: 100%;
+    line-height: 1.2;
+    text-align: left;
+    font-family: 'Trebuchet MS', Arial, sans-serif;
+    margin: 10px;
+}
+
+h2,
+h3 {
+    margin-top: 10px;
+}
+
+p {
+    margin-top: 5px;
+}
+
+/* Header and associated content - Start*/
+
+header {
+    background-color: #A9E2B8;
+    height: 160px;
+}
+
+#mobile_menu {
+    display: inline;
+}
+
+#header_layoutContainer {
+    display: grid;
+    gap: 0.2em;
+    grid-template-areas:
+        "leftColumn leftColumn rightColumn rightColumn"
+        "centerColumn centerColumn centerColumn centerColumn";
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    height: 100px;
+}
+
+#header_leftColumn {
+    grid-area: leftColumn;
+}
+
+#header_rightColumn {
+    grid-area: rightColumn;
+}
+
+#header_centerColumn {
+    grid-area: centerColumn;
+}
+
+#logo {
+    display: inline;
+}
+
+#logo img {
+    height: 95px;
+}
+
+.search_bar {
+    justify-content: center;
+}
+
+.search_field {
+    background-color: #e6e6e6;
+    padding: .4em 7em;
+    border-radius: 8px;
+    border: 3px solid #E9B2E2;
+}
+
+.search_field p {
+    margin: 0;
+    color: rgba(26, 26, 26, 0.7);
+}
+
+#main_navigation {
+    font-weight: bold;
+    padding-top: 20px;
+}
+
+#main_navigation li {
+    display: block;
+    margin-bottom: 10px;
+}
+
+#desktop_menu {
+    display: none;
+}
+
+.desktopMain_navigation {
+    display: none;
+}
+
+/* Header and associated content - End */
+
+/* Main content HOME - Start */
+
+.mainOffer_image img,
+.blog_container img {
+    display: flex;
+    height: 220px;
+    border: 5px solid #CCCCFF;
+    border-radius: 8px;
+    margin-top: 15px;
+}
+
+.currentOffers_products {
+    display: flex;
+    flex-direction: column;
+}
+
+.currentOffers_products img {
+    height: 180px;
+    border: 5px solid #E9B2E2;
+    border-radius: 8px;
+    margin-top: 15px;
+}
+
+.popularCategories_grid img {
+    height: 140px;
+    border: 5px solid #A9E2B8;
+    border-radius: 8px;
+    margin-top: 15px;
+}
+
+.introductionText {
+    margin: 2em;
+}
+
+.popularCategories {
+    margin-left: 32px;
+}
+
+.popularCategories_grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    grid-template-areas: "upperLeft upperRight" "lowerLeft lowerRight";
+}
+
+#category1 {
+    grid-area: upperLeft;
+}
+
+#category2 {
+    grid-area: upperRight;
+}
+
+#category3 {
+    grid-area: lowerLeft;
+}
+
+#category4 {
+    grid-area: lowerRight;
+}
+
+/* Main content HOME - End */
+
+/* Main content BLOG - Start */
+
+.breadCrumb_navigation {
+    display: inline;
+}
+
+ul.breadCrumb_blog {
+    padding: 5px 5px;
+    list-style: none;
+    background-color: #CCCCFF;
+    margin-top: 60px;
+}
+
+ul.breadCrumb_blog li {
+    font-size: 18px;
+}
+
+ul.breadCrumb_blog li+li:before {
+    padding: 8px;
+    color: #1a1a1a;
+    content: "/\00a0";
+}
+
+ul.breadCrumb_blog a {
+    color: #1a1a1a;
+}
+
+.blogPost {
+    padding: 15px;
+    border: 5px solid rgba(204, 204, 255, 0.5);
+    border-radius: 8px;
+    margin-top: 80px;
+}
+
+.relatedProducts {
+    margin-bottom: 25px;
+}
+
+.relatedProducts h2 {
+    margin-top: 40px;
+    margin-left: 20px;
+}
+
+.relatedProducts_images img {
+    height: 200px;
+    border: 5px solid #E9B2E2;
+    border-radius: 8px;
+    margin-top: 15px;
+}
+
+.relatedProducts_images {
+    display: flex;
+    flex-direction: column;
+}
+
+/* Main content BLOG - End */
+
+
+/* Footer and associated content - Start */
+
+footer {
+    background-color: #CCCCFF;
+    margin-top: 15px;
+    padding-top: 10px;
+}
+
+#footer_layoutContainer {
+    display: grid;
+}
+
+.footer_accordion {
+    background-color: #E9B2E2;
+    padding: 5px 10px;
+    border-radius: 8px;
+}
+
+summary {
+    font-weight: bold;
+}
+
+#contact_accordion {
+    margin: 0;
+    padding-left: 20px;
+    text-align: left;
+}
+
+#contact_accordion li {
+    display: block;
+    padding: 5px;
+}
+
+#ourStory_accordion {
+    padding-left: 20px;
+}
+
+.ourSocials {
+    margin-top: 10px;
+}
+
+.ourSocials li {
+    display: block;
+    padding: 5px;
+}
+
+.ourSocials a {
+    margin: 0;
+    padding-right: 50px;
+    text-align: left;
+}
+
+.ourSocials p {
+    font-weight: bold;
+    text-align: center;
+}
+
+.newsletter_signup {
+    background-color: #E9B2E2;
+    padding: 5px 10px 15px 10px;
+    border-radius: 8px;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+#newsletter_form {
+    margin-top: 8px;
+}
+
+#footer_bottom {
+    text-align: center;
+    background-color: #A9E2B8;
+    margin-top: 10px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    font-size: 90%;
+}
+
+#footer_bottom li {
+    margin-right: 20px;
+}
+
+/* Footer and associated content - End */
+
+@media screen and (min-width:768px) {
+    body {
+        margin: 0;
+    }
+
+    header {
+        height: 123px;
+    }
+
+    #header_layoutContainer {
+        display: flex;
+    }
+
+    #mobile_menu {
+        display: none;
+    }
+
+    .search_bar {
+        margin-top: 20px;
+    }
+
+    #desktop_menu {
+        display: flex;
+        background-color: #E9B2E2;
+        height: 40px;
+        font-size: 110%;
+        font-weight: bolder;
+    }
+
+    #desktop_menu li {
+        padding: 20px;
+    }
+
+    #desktop_menu a {
+        text-decoration: none;
+    }
+
+    #desktop_menu li:hover {
+        text-decoration: underline;
+    }
+
+    #main_navigation {
+        margin-top: 10px;
+    }
+
+    #main_navigation li {
+        display: inline;
+        margin-right: 15px;
+    }
+
+    .desktopMain_navigation {
+        display: inline;
+    }
+
+    main {
+        max-width: 800px;
+    }
+
+    .currentOffers_products {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+    }
+
+    .popularCategories_grid {
+        display: flex;
+    }
+
+    .popularCategories_grid img {
+        height: 180px;
+    }
+
+    .mainOffer_image img,
+    .blog_container img {
+        height: 300px;
+        margin-top: 50px;
+    }
+
+    .blog_container img {
+        margin-bottom: 50px;
+    }
+
+    ul.breadCrumb_blog {
+        margin-top: 0;
+    }
+
+    .relatedProducts_images {
+        flex-direction: row;
+        align-items: center;
+    }
+
+    #footer_layoutContainer {
+        display: flex;
+    }
+
+    .footer_accordion {
+        margin-bottom: 60px;
+    }
+
+}
